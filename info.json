@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "c1da42c7a2661d149e5c0de1a0a000dbd6e72d85",
+    "author": "Cristian Román-Palacios <cromanpa94@gmail.com>",
+    "time": "2026-12-24T23:03:53Z",
+    "files": 2,
+    "merge": false,
+    "message": "Minor updates when seqs are not found\n"
+  },
+  "repo": "https://github.com/ropensci/phruta",
+  "pkg": "phruta",
+  "time": "2026-12-24T23:48:06Z"
+}
